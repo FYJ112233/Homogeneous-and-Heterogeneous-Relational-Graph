@@ -16,7 +16,7 @@ Pytorch Code of  our approach for "Homogeneous and Heterogeneous Relational Grap
 
 *The code has been tested in Python 3.7, PyTorch=1.0. Both of these two datasets may have some fluctuation due to random splitting
 
-### **1. Prepare the datasets.**
+### **1. Prepare the datasets.** 
 
 - (1) RegDB Dataset [1]: The RegDB dataset can be downloaded from this [website](http://dm.dongguk.edu/link.html) by submitting a copyright form.
 
